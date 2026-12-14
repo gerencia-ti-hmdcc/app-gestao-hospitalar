@@ -164,27 +164,37 @@ if ($link_pagina == 'dashboard') {
                         'icon' => 'fas fa-heartbeat',
                         'strip' => 'strip-green'
                     ],
+                    // [
+                    //     'label' => 'Clínica Cirúrgica',
+                    //     'meta' => $meta_total_clinica_cirurgica,
+                    //     'realizado' => $total_clinica_cirurgica,
+                    //     'porcentagem' => $porcentagem_geral_clinica_cirurgica,
+                    //     'realizado_periodo' => $porcentagem_realizado_cir,
+                    //     'ideal' => (int) $ideal_realizado_atual_cir,
+                    //     'internas' => $admissoes_internas_c_cirurgica,
+                    //     'icon' => 'fas fa-cut',
+                    //     'strip' => 'strip-green'
+                    // ],
                     [
-                        'label' => 'Clínica Cirúrgica',
-                        'meta' => $meta_total_clinica_cirurgica,
-                        'realizado' => $total_clinica_cirurgica,
-                        'porcentagem' => $porcentagem_geral_clinica_cirurgica,
-                        'realizado_periodo' => $porcentagem_realizado_cir,
-                        'ideal' => (int) $ideal_realizado_atual_cir,
-                        'internas' => $admissoes_internas_c_cirurgica,
+                        'label' => 'Neurocirurgia',
                         'icon' => 'fas fa-cut',
-                        'strip' => 'strip-green'
+                        'strip' => 'strip-green',
+                        'meta' => $meta_total_neurocirurgia,
+                        'realizado' => $total_neurocirurgia,
+                        'porcentagem' => $porcentagem_geral_neurocirurgia,
+                        'realizado_periodo' => $porcentagem_realizado_neurocirurgia,
+                        'ideal' => (int) $ideal_realizado_atual_neurocirurgia,
                     ],
-                    [
-                        'label' => 'Hospital Dia',
-                        'meta' => $meta_admissoes_hd,
-                        'realizado' => $admissoes_hd,
-                        'porcentagem' => $porcentagem_geral_hd,
-                        'realizado_periodo' => $porcentagem_realizado_hd,
-                        'ideal' => (int) $ideal_realizado_atual_hd,
-                        'icon' => 'fas fa-sun',
-                        'strip' => 'strip-green'
-                    ],
+                    // [
+                    //     'label' => 'Hospital Dia',
+                    //     'meta' => $meta_admissoes_hd,
+                    //     'realizado' => $admissoes_hd,
+                    //     'porcentagem' => $porcentagem_geral_hd,
+                    //     'realizado_periodo' => $porcentagem_realizado_hd,
+                    //     'ideal' => (int) $ideal_realizado_atual_hd,
+                    //     'icon' => 'fas fa-sun',
+                    //     'strip' => 'strip-green'
+                    // ],
                 ];
                 ?>
 
